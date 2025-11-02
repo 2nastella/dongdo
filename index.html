@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>온라인 학교 갤러리 - 메인 (반응형)</title>
+
+  <style>
+    /* ----------------------------
+       기본 스타일
+    -----------------------------*/
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background-color: #f8f9fb;
+      color: #333;
+      line-height: 1.6;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ----------------------------
+       헤더
+    -----------------------------*/
+    header {
+      background-color: #f6e2b3;
+      padding: 40px 20px 30px;
+      text-align: center;
+      position: relative;
+    }
+    header .page-tag {
+      position: absolute;
+      top: 15px;
+      left: 20px;
+      background-color: #203864;
+      color: #fff;
+      border: none;
+      padding: 5px 10px;
+      font-size: 0.9rem;
+      border-radius: 4px;
+    }
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+    header .sub-title {
+      color: #a35b00;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    /* ----------------------------
+       슬라이드 영역
+    -----------------------------*/
+    .slider {
+      padding: 40px 0 20px;
+      background-color: #fff;
+      text-align: center;
+    }
+    .slider h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .slider-wrapper {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .slide {
+      width: 300px;
+      height: 200px;
+      background-color: #ddd;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+    .credit {
+      margin-top: 15px;
+      font-size: 0.85rem;
+      color: #666;
+    }
+
+    /* ----------------------------
+       최근 콘텐츠 영역
+    -----------------------------*/
+    .recent {
+      padding: 40px 20px;
+      background-color: #eaf3f9;
+    }
+    .recent h2 {
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .content-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0.08);
+    }
+    .thumb {
+      width: 220px;
+      height: 150px;
+      background-color: #ddd;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+    .content-card .info p {
+      margin: 4px 0;
+      font-size: 0.95rem;
+    }
+
+    .more-btn {
+      display: block;
+      width: 120px;
+      margin: 25px auto 0;
+      text-align: center;
+      background-color: #203864;
+      color: white;
+      padding: 10px 0;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .more-btn:hover {
+      background-color: #10284c;
+    }
+
+    /* ----------------------------
+       푸터
+    -----------------------------*/
+    footer {
+      background-color: #eaeaea;
+      text-align: center;
+      padding: 25px 10px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+
+    /* ----------------------------
+       반응형 (모바일, 태블릿)
+    -----------------------------*/
+    @media (max-width: 1024px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+      .slide {
+        width: 260px;
+        height: 180px;
+      }
+      .thumb {
+        width: 200px;
+        height: 130px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 25px 10px;
+      }
+      header h1 {
+        font-size: 1.4rem;
+      }
+      .slider-wrapper {
+        flex-direction: column;
+        align-items: center;
+      }
+      .slide {
+        width: 90%;
+        height: 180px;
+      }
+      .recent {
+        padding: 25px 10px;
+      }
+      .content-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .thumb {
+        width: 90%;
+        height: 180px;
+      }
+      .info {
+        margin-top: 10px;
+      }
+      .more-btn {
+        width: 80%;
+      }
+      footer {
+        font-size: 0.8rem;
+        padding: 15px 5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 헤더 -->
+  <header>
+    <button class="page-tag">MAIN PAGE</button>
+    <h1>온라인 학교 갤러리</h1>
+    <p class="sub-title">ONLINE SCHOOL GALLERY</p>
+  </header>
+
+  <!-- 메인 콘텐츠 -->
+  <main>
+    <!-- 슬라이드 -->
+    <section class="slider">
+      <h2>2025 온라인 학교 갤러리</h2>
+      <div class="slider-wrapper">
+        <div class="slide"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+      </div>
+      <p class="credit">출처: 서울 본사 / 출처: 온라인 갤러리</p>
+    </section>
+
+    <!-- 최근 콘텐츠 -->
+    <section class="recent">
+      <h2>최근 콘텐츠</h2>
+
+      <div class="content-card">
+        <div class="thumb"></div>
+        <div class="info">
+          <p>학생명: 홍길동</p>
+          <p>학년/반: 3학년 2반</p>
+          <p>작품 설명: 봄 풍경 수채화</p>
+        </div>
+      </div>
+
+      <div class="content-card">
+        <div class="thumb"></div>
+        <div class="info">
+          <p>학생명: 김하늘</p>
+          <p>학년/반: 2학년 1반</p>
+          <p>작품 설명: 디지털 콜라주</p>
+        </div>
+      </div>
+
+      <div class="content-card">
+        <div class="thumb"></div>
+        <div class="info">
+          <p>학생명: 이준서</p>
+          <p>학년/반: 1학년 3반</p>
+          <p>작품 설명: 환경 포스터</p>
+        </div>
+      </div>
+
+      <a href="sub.html" class="more-btn">더보기 →</a>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer>
+    <p>© 교육원 | 이용약관 | 개인정보처리방침 | 이메일무단수집거부</p>
+    <p>서울특별시 교육청 | 대표전화 02-1234-5678 | info@dodooedu.kr</p>
+  </footer>
+</body>
+</html>
